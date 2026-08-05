@@ -1,0 +1,37 @@
+# === Python ===
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+*.cfg
+
+# === Ambientes Virtuais ===
+.venv/
+venv/
+env/
+ENV/
+*.isencl
+
+# === Django ===
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+media/
+staticfiles/
+
+# === Segurança (Variáveis de Ambiente) ===
+.env
+.flaskenv
+
+# === IDEs e Editores ===
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# === Sistema Operacional ===
+.DS_Store
+Thumbs.db
